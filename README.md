@@ -1,15 +1,14 @@
-
-Live Link : https://the-spicy-biryani.vercel.app
-
-Demo Admin_Email=tafia@gmail.com
-Demo Admin_password=Tafia26@#
-
 # 🍛 TheSpicyBiryani
 
 **TheSpicyBiryani** is a modern restaurant web application built with **Next.js**.
 It allows users to explore delicious biryani dishes, view detailed food items, and manage products through an admin-friendly dashboard. The platform provides a smooth and responsive user experience with authentication and dynamic data from MongoDB.
 
 ---
+Live Link : https://the-spicy-biryani.vercel.app
+
+Demo Admin_Email=tafia@gmail.com
+Demo Admin_password=Tafia26@#
+
 
 ## 🚀 Project Description
 
