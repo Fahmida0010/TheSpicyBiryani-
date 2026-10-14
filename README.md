@@ -125,5 +125,31 @@ http://localhost:3000
 * Admin analytics dashboard
 
 ---
+## 📦 Dependencies Used
+
+### Production Dependencies
+
+- **Next.js** – React-based framework for server-side rendering, routing, and full-stack web development.
+- **React & React DOM** – Building interactive and reusable user interface components.
+- **MongoDB** – Database connectivity and data management.
+- **NextAuth.js** – Authentication and session management.
+- **Bcrypt & Bcrypt.js** – Password hashing for secure user authentication.
+- **Stripe** – Payment processing and online payment integration.
+- **Nodemailer** – Sending emails from the application.
+- **Framer Motion** – Smooth animations and interactive UI transitions.
+- **React Hot Toast** – Toast notifications for user feedback.
+- **React Icons** – Icons for the user interface.
+- **SweetAlert2** – Custom alerts, confirmation dialogs, and popup messages.
+
+### Development Dependencies
+
+- **Tailwind CSS** – Utility-first CSS framework for responsive UI styling.
+- **@tailwindcss/postcss** – Tailwind CSS integration with PostCSS.
+- **ESLint** – Code linting and code quality checks.
+- **eslint-config-next** – Next.js-specific ESLint rules and best practices.
+- **Babel React Compiler Plugin** – React Compiler integration for optimization.
+
+---
+
 
 ⭐ If you like this project, feel free to give it a star on GitHub!
