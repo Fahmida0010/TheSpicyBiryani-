@@ -7,6 +7,7 @@ It allows users to explore delicious biryani dishes, view detailed food items, a
 Live Link : https://the-spicy-biryani.vercel.app
 
 Demo Admin_Email=tafia@gmail.com
+
 Demo Admin_password=Tafia26@#
 
 
